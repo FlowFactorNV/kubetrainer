@@ -25,7 +25,14 @@ npx kubernetes-mcp-server@latest --port 8001
 ```
 
 The server makes use of your `~/.kube/config` file to establish a connection to your cluster. Make sure the default 
-context is set to the cluster you want to work in (but KubeTrainer will also warn you).
+context is set to the cluster you want to work in (but KubeTrainer will also warn you). If you have kind and Docker
+installed, you can create a local cluster from the project root with:
+
+```shell
+kind create cluster --config kind-config.yaml 
+```
+
+This will start a 3-node cluster as specified in `kind-config.yaml`.
 
 ### 2. Setting Google API key
 
